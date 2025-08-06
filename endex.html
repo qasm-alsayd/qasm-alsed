@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=0,1'>
+    <link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+   <div class="calculator">
+        <h2>آلة حاسبة بسيطة</h2>
+        <div class="inputs">
+            <input type="number" id="num1" placeholder="الرقم الأول">
+            <select id="operation">
+                <option value="+">+</option>
+                <option value="-">-</option>
+                <option value="X">×</option>
+                <option value="/">/</option>
+            </select>
+            <input type="number" id="num2" placeholder="الرقم الثاني">
+        </div>
+        <button onclick="calculate()">احسب</button>
+        
+    </div>
+    <script src="./scrpt.js"></script>
+
+</body>
+</html>
